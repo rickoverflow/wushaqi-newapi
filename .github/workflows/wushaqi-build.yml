@@ -1,5 +1,5 @@
 name: wushaqi-build
-on: [push, workflow_dispatch]
+"on": [push, workflow_dispatch]
 permissions: {contents: read, packages: write}
 jobs:
   build:
